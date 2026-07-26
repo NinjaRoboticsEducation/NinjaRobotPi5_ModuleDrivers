@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.swp
+*.swo
+.DS_Store
+mic.json
+/*.wav
+/*.log
